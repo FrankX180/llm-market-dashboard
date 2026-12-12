@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:47:34",
-  "price_points": 194,
-  "price_daily": 375,
+  "updated_at": "2026-12-12T15:05:45",
+  "price_points": 195,
+  "price_daily": 376,
   "usage_days": 371,
   "product_days": 371,
   "price_status": {
@@ -11,11 +11,11 @@
     "skipped": [
       "api: skipped (no SILICONDATA_API_TOKEN)"
     ],
-    "last_date": "2026-12-10"
+    "last_date": "2026-12-11"
   },
   "last_price": {
-    "date": "2026-12-10",
-    "value": 0.8479,
+    "date": "2026-12-11",
+    "value": 0.8725,
     "source": "public_embed",
     "note": "portal token-index-chart RSC"
   },
