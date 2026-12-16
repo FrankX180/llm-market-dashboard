@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:51:44",
+  "updated_at": "2026-12-16T11:55:56",
   "price_points": 198,
   "price_daily": 379,
   "usage_days": 378,
@@ -7,7 +7,7 @@
   "price_status": {
     "source": "public_embed",
     "error": null,
-    "stale_days": 1,
+    "stale_days": 2,
     "skipped": [
       "api: skipped (no SILICONDATA_API_TOKEN)"
     ],
