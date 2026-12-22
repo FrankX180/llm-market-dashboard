@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T06:16:28",
-  "price_points": 203,
-  "price_daily": 384,
+  "updated_at": "2026-12-22T07:01:59",
+  "price_points": 204,
+  "price_daily": 385,
   "usage_days": 385,
-  "product_days": 384,
+  "product_days": 385,
   "price_status": {
     "source": "public_embed",
     "error": null,
@@ -11,11 +11,11 @@
     "skipped": [
       "api: skipped (no SILICONDATA_API_TOKEN)"
     ],
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-20"
   },
   "last_price": {
-    "date": "2026-12-19",
-    "value": 0.8879,
+    "date": "2026-12-20",
+    "value": 0.8758,
     "source": "public_embed",
     "note": "portal token-index-chart RSC"
   },
@@ -24,11 +24,11 @@
     "Total": "32245.9223"
   },
   "last_product": {
-    "date": "2026-12-19",
-    "price_sdllmtk": 0.8879,
-    "usage_total_b": 35321.2841,
-    "spend_usd_day": 31361768.15239,
-    "product_raw": 31361.76815239
+    "date": "2026-12-20",
+    "price_sdllmtk": 0.8758,
+    "usage_total_b": 32245.9223,
+    "spend_usd_day": 28240978.75034,
+    "product_raw": 28240.97875034
   },
   "formula": "spend_usd_day = SDLLMTK * usage_total_b * 1000",
   "charts": [
